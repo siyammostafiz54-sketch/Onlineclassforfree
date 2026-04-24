@@ -1,0 +1,9 @@
+# Database URL (SQLite for dev, PostgreSQL for production)
+DATABASE_URL="file:./dev.db"
+
+# NextAuth Secret (generate with: openssl rand -base64 32)
+NEXTAUTH_SECRET="your-secret-here"
+NEXTAUTH_URL="http://localhost:3000"
+
+# Vercel Blob (optional, use only if you enable file upload)
+BLOB_READ_WRITE_TOKEN="vercel_blob_token_here"

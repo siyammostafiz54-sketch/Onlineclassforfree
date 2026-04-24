@@ -1,0 +1,36 @@
+smm-academy/
+├── .env.example
+├── package.json
+├── next.config.js
+├── tailwind.config.js
+├── postcss.config.js
+├── tsconfig.json
+├── prisma/
+│   └── schema.prisma
+├── public/
+│   └── (empty)
+├── app/
+│   ├── layout.tsx
+│   ├── page.tsx
+│   ├── globals.css
+│   ├── api/
+│   │   ├── auth/
+│   │   │   └── [...nextauth]/
+│   │   │       └── route.ts
+│   │   ├── register/
+│   │   │   └── route.ts
+│   │   └── tasks/
+│   │       └── route.ts
+│   ├── dashboard/
+│   │   └── page.tsx
+│   ├── login/
+│   │   └── page.tsx
+│   ├── register/
+│   │   └── page.tsx
+│   └── components/
+│       ├── Navbar.tsx
+│       └── SessionProvider.tsx (optional)
+├── lib/
+│   ├── prisma.ts
+│   ├── auth.ts
+│   └── upload.ts
